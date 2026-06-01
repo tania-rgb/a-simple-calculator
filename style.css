@@ -1,0 +1,27 @@
+body{
+ 
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 50px;
+
+}
+
+#screen{
+    width: 200px;
+    height: 35px;
+    font-size: 20px;
+        margin-bottom: 10px;
+}
+
+button{
+    background-color: grey;
+    width: 40px;
+    height: 40px;
+    font-size: 25px;
+    margin: 2px;
+}
+.t{
+margin-left: 30%;
+   width: 40%;
+    border: 2px solid black;
+}
